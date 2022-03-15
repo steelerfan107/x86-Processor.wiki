@@ -25,13 +25,20 @@ Handles address generation for memory access
 | MMX | 1 bit | Designates if operation uses MMX register |
 | Address A/Value A | 64 bit | Holds either an address if there is a memory read required, or the value from a register |
 | Address B/Value B | 64 bit | Holds either an address if there is a memory read required, or the value from a register |
-| Descriptor for A | x bit | Shows what is in Address A/Value A |
-| Descriptor for B | x bit | Shows what is in Address A/Value B |
+| Descriptor for A | 1 bit | Shows what is in Address A/Value A |
+| Descriptor for B | 1 bit | Shows what is in Address A/Value B |
 | Stack pointer | 32 bit | |
 | Opcode | | |
 | Opsize | | |
 | Valid | 1 bit | |
 | Branch taken | 1 bit | |
+
+### Descriptor Decoding
+Combine with MMX bit to determine if the registers are using general operations or MMX operations
+| Value | Result |
+| ----- | ------ |
+| 0 | Contains a value from a general purpose register or a displacement. No memory access needed |
+| 1 | Contains address from a general purpose register. Needs memory access |
 
 ## Components
 
