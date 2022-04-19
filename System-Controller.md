@@ -5,21 +5,22 @@ The System Controller contains seperate parallel state machines handling jumps, 
 ## Instruction Memory Interface
 | Name | Size | Function |
 | ---- | ---- | -------- |
-| imem_valid | 1 bit | Indicates valid transaction |
-| imem_ready | 1 bit | Indicates transaction was accepted |
-| imem_address | IADDRW bits | The address of the transaction |
-| imem_wr_en | 1 bit | Transaction is a write |
-| imem_wr_data  | IDATAW bits | The write data of the transaction. |
-| imem_wr_size | ISIZEW bits | The size of the transaction |
-| imem_dp_valid | 1 bit | Indicates valid data response |
-| imem_dp_ready  | 1 bit | Indicates valid data was accepted |
-| imem_dp_read_data | IDATAW bits | The return data bus. |
+| mem_valid | 1 bit | Indicates valid transaction |
+| mem_ready | 1 bit | Indicates transaction was accepted |
+| mem_address | IADDRW bits | The address of the transaction |
+| mem_wr_en | 1 bit | Transaction is a write |
+| mem_wr_data  | IDATAW bits | The write data of the transaction. |
+| mem_wr_size | ISIZEW bits | The size of the transaction |
+| mem_dp_valid | 1 bit | Indicates valid data response |
+| mem_dp_ready  | 1 bit | Indicates valid data was accepted |
+| mem_dp_read_data | IDATAW bits | The return data bus. |
 
 ## System Controller Control Interface
 | Name | Size | Description |
 | ---- | ---- | ----------- |
 | flush_fetch | 1 bit | Output |
-| flush_decode | 1 bit | Output |
+| flush_decode_0 | 1 bit | Output |
+| flush_decode_1 | 1 bit | Output |
 | flush_register | 1 bit | Output |
 | flush_address | 1 bit | Output |
 | flush_execute | 1 bit | Output |
@@ -28,6 +29,8 @@ The System Controller contains seperate parallel state machines handling jumps, 
 | fetch_load_address | 32 bits | Output |
 | decode_start_interrupt | 1 bit | Output |
 | decode_end_interrupt | 1 bit | Input |
+| reg_load_cs | 1 bit | Output |
+| reg_cs | 1 bit | Output |
 
 ## System Control Missed Jump
 
