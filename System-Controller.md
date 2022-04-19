@@ -33,7 +33,16 @@ The System Controller contains seperate parallel state machines handling jumps, 
 
 ## Components
 
-### Stage 0 Diagram
+### Interrupts
+
+#### Top Level Diagram
+
+![image](https://user-images.githubusercontent.com/2293503/163900500-7b5f274e-0e2d-46b6-8843-bd4ff7f6322c.png)
+
+#### State Diagram
+
+![image](https://user-images.githubusercontent.com/2293503/163900448-2cb82547-af35-4b8d-89eb-631761333d63.png)
+
 
 
 
