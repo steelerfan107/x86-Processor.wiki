@@ -18,14 +18,16 @@ The System Controller contains seperate parallel state machines handling jumps, 
 ## System Controller Control Interface
 | Name | Size | Description |
 | ---- | ---- | ----------- |
-| flush_fetch | 1 bit | |
-| flush_decode | 1 bit | |
-| flush_register | 1 bit | |
-| flush_address | 1 bit | |
-| flush_execute | 1 bit | |
-| flush_writeback | 1 bit | |
-| fetch_load | 1 bit | |
-| fetch_load_address | 32 bits | |
+| flush_fetch | 1 bit | Output |
+| flush_decode | 1 bit | Output |
+| flush_register | 1 bit | Output |
+| flush_address | 1 bit | Output |
+| flush_execute | 1 bit | Output |
+| flush_writeback | 1 bit | Output |
+| fetch_load | 1 bit | Output |
+| fetch_load_address | 32 bits | Output |
+| decode_start_interrupt | 1 bit | Output |
+| decode_end_interrupt | 1 bit | Input |
 
 ## System Control Missed Jump
 
